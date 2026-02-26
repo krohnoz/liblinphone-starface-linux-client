@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  starface-bff:
+    build: .
+    container_name: starface-bff
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    restart: unless-stopped
